@@ -4,4 +4,4 @@
 |---|---|---|
 |🏆|Noa|🏆|
 |🏆|Hananel|🏆|
-|🏆|Ariel (@SnowRaven)|🏆|
+|🏆|[Ariel](https://github.com/SnowRaven)|🏆|
