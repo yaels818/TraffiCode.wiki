@@ -5,4 +5,4 @@
 |🏆|Noa|🏆|
 |🏆|Hananel|🏆|
 |🏆|[Ariel](https://github.com/SnowRaven)|🏆|
-|🏆|[Ari](https://github.com/Archaru)|🏆|
+|🏆|[Ari](https://github.com/Archaru) - The Reigning Master - 0 hits on peds and cars!|🔱|
