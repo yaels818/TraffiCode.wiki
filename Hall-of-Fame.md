@@ -5,3 +5,4 @@
 |🏆|Noa|🏆|
 |🏆|Hananel|🏆|
 |🏆|[Ariel](https://github.com/SnowRaven)|🏆|
+|🏆|[Ari](https://github.com/Archaru)|🏆|
