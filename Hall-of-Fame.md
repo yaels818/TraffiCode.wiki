@@ -5,6 +5,6 @@
 |🏆|Noa|🏆|
 |🏆|Hananel|🏆|
 |🏆|Ariel|🏆|
-|🔱|Ari) - **The Reigning Master** - 0 hits (both pedestrians and cars!)|🔱|
+|🔱|Ari - **The Reigning Master** - 0 hits (both pedestrians and cars!)|🔱|
 |🏆|Alla|🏆|
 |🏆|Hadas|🏆|
